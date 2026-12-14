@@ -69,3 +69,4 @@ Check that your guitar input is armed on the track, the Gain knob is raised, and
 Softube Vintage Amp Room is a trademark of Softube AB. Amp and cabinet names referenced belong to their respective manufacturers. This page is an unofficial quick-start reference and is not affiliated with Softube.
 
 <!-- m:54cc15cc7f -->
+
